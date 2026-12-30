@@ -1,4 +1,4 @@
-# Development metadata such as .devcontainer, .idea, .vscode and .github is
+# Development metadata such as .devcontainer, .vscode and .github is
 # intentionally versioned in this repository.
 
 *.code-workspace
