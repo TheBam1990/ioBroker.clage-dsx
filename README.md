@@ -109,6 +109,6 @@ For updates, write the same structure including a numeric `id` to `timers.update
 
 ## License
 
-Copyright (c) 2026 TheBam <elektrobam@gmx.de>
+Copyright (c) 2026-2027 TheBam <elektrobam@gmx.de>
 
 MIT License. See [LICENSE](LICENSE).
